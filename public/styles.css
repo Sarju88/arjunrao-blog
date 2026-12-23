@@ -85,6 +85,8 @@ h1, h2, figure, blockquote, p { margin: 0; }
   list-style: none;
 }
 
+.post-grid:has(> :only-child) { grid-template-columns: minmax(0, 28rem); }
+
 .post-card {
   display: flex;
   flex-direction: column;
